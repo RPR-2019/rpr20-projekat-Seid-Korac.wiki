@@ -25,13 +25,13 @@
 **9. Da li se liste kartica moraju kreirati, azurirati, gledati i brisati?**\
      _Listama kartica odnosno grupe kojima one eventualne mogu biti dodijeljene isključivo manipuliše korisnik koji koristi aplikaciju. Dakle, on i kreira i ažurira i briše liste/grupe._
 
-**10. Da li treba omoguciti sljedece stvari unutar kartice:**\
-* Checklist - _Da, može korisniku pomoći pri pregledu_\
-* Dodavanje opisa zadatka - _Svakako_\
-* Rok da se task uradi - _Da_\
-* Postavljanje vizuelne labele na taskove - _Da, ali sa ovim nije neophodno previše komplikovati. Jedan dovoljan vid vizuelne labele može biti samo boja kartice_\
-* Omoguciti upload fileova relevantnih za task - _Da_\
-* Omoguciti kompatabilnost sa nekim eksternim APIem - _Zasad ne_\
+**10. Da li treba omoguciti sljedece stvari unutar kartice:**
+* Checklist - _Da, može korisniku pomoći pri pregledu_
+* Dodavanje opisa zadatka - _Svakako_
+* Rok da se task uradi - _Da_
+* Postavljanje vizuelne labele na taskove - _Da, ali sa ovim nije neophodno previše komplikovati. Jedan dovoljan vid vizuelne labele može biti samo boja kartice_
+* Omoguciti upload fileova relevantnih za task - _Da_
+* Omoguciti kompatabilnost sa nekim eksternim APIem - _Zasad ne_
 * Eksterni emojis i stickeri - _Ne u smislu da ih korisnik može po volji koristiti ali da u smislu da aplikacija interno koristi neke stickere/emoji-e kao pomoćnu indikaciju. Na primjer, znak zvonceta kao indikacija da se bliži rok nekom tasku._
 
 **11. Da li ce korisnik moci kreirati vise radnih mjesta (workspace)?**\
